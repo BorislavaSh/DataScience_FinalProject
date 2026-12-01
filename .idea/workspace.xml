@@ -4,13 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="b296335a-4b63-40ae-af0e-53358b5eb481" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/.idea/DataScience_FinalProject.iml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-    </list>
+    <list default="true" id="b296335a-4b63-40ae-af0e-53358b5eb481" name="Changes" comment="Initialize project structure and README" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -18,6 +12,71 @@
   </component>
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "https://github.com/BorislavaSh/DataScience_FinalProject.git",
+    "accountId": "13bca615-d542-4557-8571-ba6315f92d02"
+  }
+}]]></component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.0001904133602906" />
+      <entry key="MS500" value="1.24354024174" />
+      <entry key="S2" value="3.126563766567274" />
+      <entry key="S5" value="5.8287683219017" />
+      <entry key="S10" value="8.017887250230764" />
+      <entry key="S30" value="10.381682711983041" />
+      <entry key="S60" value="11.146323028092255" />
+      <entry key="M2" value="11.56129654633385" />
+      <entry key="M5" value="11.821570760174154" />
+      <entry key="M10" value="11.910285444361294" />
+      <entry key="M15" value="11.940078550530608" />
+      <entry key="M30" value="11.969983239222389" />
+      <entry key="H1" value="11.984977579911583" />
+      <entry key="H2" value="11.992485276186777" />
+      <entry key="H4" value="11.996241759170122" />
+      <entry key="D1" value="11.999373504414828" />
+      <entry key="W1" value="11.999910497639622" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="0.0" />
+      <entry key="S5" value="0.0" />
+      <entry key="S10" value="0.0" />
+      <entry key="S30" value="0.0" />
+      <entry key="S60" value="0.0" />
+      <entry key="M2" value="0.0" />
+      <entry key="M5" value="0.0" />
+      <entry key="M10" value="0.0" />
+      <entry key="M15" value="0.0" />
+      <entry key="M30" value="0.0" />
+      <entry key="H1" value="0.0" />
+      <entry key="H2" value="0.0" />
+      <entry key="H4" value="0.0" />
+      <entry key="D1" value="0.0" />
+      <entry key="W1" value="0.0" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.9661189868811363" />
+      <entry key="MS500" value="1.234496228928091" />
+      <entry key="S2" value="3.103802220386703" />
+      <entry key="S5" value="5.7968604536182" />
+      <entry key="S10" value="7.99235171187284" />
+      <entry key="S30" value="10.369869820651656" />
+      <entry key="S60" value="11.139900420436819" />
+      <entry key="M2" value="11.557946904197651" />
+      <entry key="M5" value="11.82019643675154" />
+      <entry key="M10" value="11.909592429464515" />
+      <entry key="M15" value="11.939615231714198" />
+      <entry key="M30" value="11.96975092331542" />
+      <entry key="H1" value="11.98486125744676" />
+      <entry key="H2" value="11.992427073778108" />
+      <entry key="H4" value="11.996212647665658" />
+      <entry key="D1" value="11.999368651066328" />
+      <entry key="W1" value="11.999909804269068" />
+    </decayedShown>
   </component>
   <component name="ProjectColorInfo"><![CDATA[{
   "associatedIndex": 7,
@@ -63,6 +122,15 @@
       <option name="presentableId" value="Default" />
       <updated>1796141113354</updated>
     </task>
+    <task id="LOCAL-00001" summary="Initialize project structure and README">
+      <option name="closed" value="true" />
+      <created>1796141937876</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1796141937876</updated>
+    </task>
+    <option name="localTasksCounter" value="2" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -78,5 +146,9 @@
         </entry>
       </map>
     </option>
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="Initialize project structure and README" />
+    <option name="LAST_COMMIT_MESSAGE" value="Initialize project structure and README" />
   </component>
 </project>
