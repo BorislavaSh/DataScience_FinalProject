@@ -4,7 +4,10 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="b296335a-4b63-40ae-af0e-53358b5eb481" name="Changes" comment="Initialize project structure and README" />
+    <list default="true" id="b296335a-4b63-40ae-af0e-53358b5eb481" name="Changes" comment="Add datasets">
+      <change afterPath="$PROJECT_DIR$/src/parsing.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -13,78 +16,85 @@
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
-  <component name="GithubPullRequestsUISettings"><![CDATA[{
-  "selectedUrlAndAccountId": {
-    "url": "https://github.com/BorislavaSh/DataScience_FinalProject.git",
-    "accountId": "13bca615-d542-4557-8571-ba6315f92d02"
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;BorislavaSh&quot;
   }
-}]]></component>
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/BorislavaSh/DataScience_FinalProject.git&quot;,
+    &quot;accountId&quot;: &quot;13bca615-d542-4557-8571-ba6315f92d02&quot;
+  }
+}</component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0001904133602906" />
-      <entry key="MS500" value="1.24354024174" />
-      <entry key="S2" value="3.126563766567274" />
-      <entry key="S5" value="5.8287683219017" />
-      <entry key="S10" value="8.017887250230764" />
-      <entry key="S30" value="10.381682711983041" />
-      <entry key="S60" value="11.146323028092255" />
-      <entry key="M2" value="11.56129654633385" />
-      <entry key="M5" value="11.821570760174154" />
-      <entry key="M10" value="11.910285444361294" />
-      <entry key="M15" value="11.940078550530608" />
-      <entry key="M30" value="11.969983239222389" />
-      <entry key="H1" value="11.984977579911583" />
-      <entry key="H2" value="11.992485276186777" />
-      <entry key="H4" value="11.996241759170122" />
-      <entry key="D1" value="11.999373504414828" />
-      <entry key="W1" value="11.999910497639622" />
+      <entry key="MS100" value="1.5142343982540766E-31" />
+      <entry key="MS500" value="1.1950796375483303E-6" />
+      <entry key="S2" value="0.062247751622967994" />
+      <entry key="S5" value="0.6118342763408051" />
+      <entry key="S10" value="1.344825250268408" />
+      <entry key="S30" value="2.433585951145209" />
+      <entry key="S60" value="3.281021732333698" />
+      <entry key="M2" value="4.487141471967105" />
+      <entry key="M5" value="8.537473717706039" />
+      <entry key="M10" value="16.114598186558705" />
+      <entry key="M15" value="21.927775569166627" />
+      <entry key="M30" value="31.54370685775965" />
+      <entry key="H1" value="38.642218286759636" />
+      <entry key="H2" value="42.99391663704756" />
+      <entry key="H4" value="45.408731645592965" />
+      <entry key="D1" value="47.55527866477253" />
+      <entry key="W1" value="47.93614584769955" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="0.0" />
-      <entry key="MS500" value="0.0" />
-      <entry key="S2" value="0.0" />
-      <entry key="S5" value="0.0" />
-      <entry key="S10" value="0.0" />
-      <entry key="S30" value="0.0" />
-      <entry key="S60" value="0.0" />
-      <entry key="M2" value="0.0" />
-      <entry key="M5" value="0.0" />
-      <entry key="M10" value="0.0" />
-      <entry key="M15" value="0.0" />
-      <entry key="M30" value="0.0" />
-      <entry key="H1" value="0.0" />
-      <entry key="H2" value="0.0" />
-      <entry key="H4" value="0.0" />
-      <entry key="D1" value="0.0" />
-      <entry key="W1" value="0.0" />
+      <entry key="MS100" value="1.0000000000027192" />
+      <entry key="MS500" value="1.0048627899819615" />
+      <entry key="S2" value="1.2640714063379643" />
+      <entry key="S5" value="1.5870681935624487" />
+      <entry key="S10" value="1.7662254398139658" />
+      <entry key="S30" value="1.9619249155829779" />
+      <entry key="S60" value="2.3199060719620554" />
+      <entry key="M2" value="3.0144053696562487" />
+      <entry key="M5" value="4.014282521086704" />
+      <entry key="M10" value="4.781209445094587" />
+      <entry key="M15" value="5.239676780329308" />
+      <entry key="M30" value="5.924556169147803" />
+      <entry key="H1" value="6.399174719515148" />
+      <entry key="H2" value="6.681553260258851" />
+      <entry key="H4" value="6.835949599537264" />
+      <entry key="D1" value="6.971958934644789" />
+      <entry key="W1" value="6.995976616678071" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.9661189868811363" />
-      <entry key="MS500" value="1.234496228928091" />
-      <entry key="S2" value="3.103802220386703" />
-      <entry key="S5" value="5.7968604536182" />
-      <entry key="S10" value="7.99235171187284" />
-      <entry key="S30" value="10.369869820651656" />
-      <entry key="S60" value="11.139900420436819" />
-      <entry key="M2" value="11.557946904197651" />
-      <entry key="M5" value="11.82019643675154" />
-      <entry key="M10" value="11.909592429464515" />
-      <entry key="M15" value="11.939615231714198" />
-      <entry key="M30" value="11.96975092331542" />
-      <entry key="H1" value="11.98486125744676" />
-      <entry key="H2" value="11.992427073778108" />
-      <entry key="H4" value="11.996212647665658" />
-      <entry key="D1" value="11.999368651066328" />
-      <entry key="W1" value="11.999909804269068" />
+      <entry key="MS100" value="4.8220294914412175E-5" />
+      <entry key="MS500" value="0.1379510967496902" />
+      <entry key="S2" value="0.8397168095887111" />
+      <entry key="S5" value="1.902889007592654" />
+      <entry key="S10" value="2.9270276058453355" />
+      <entry key="S30" value="4.31939535970832" />
+      <entry key="S60" value="5.551907182038868" />
+      <entry key="M2" value="7.466592532804852" />
+      <entry key="M5" value="12.530615389682447" />
+      <entry key="M10" value="20.881630572497347" />
+      <entry key="M15" value="27.156437300770936" />
+      <entry key="M30" value="37.46155530615007" />
+      <entry key="H1" value="45.03761767668058" />
+      <entry key="H2" value="49.673456200934574" />
+      <entry key="H4" value="52.24363986150603" />
+      <entry key="D1" value="54.52705895817495" />
+      <entry key="W1" value="54.93209681602599" />
     </decayedShown>
   </component>
-  <component name="ProjectColorInfo"><![CDATA[{
-  "associatedIndex": 7,
-  "fromUser": false
-}]]></component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 7,
+  &quot;fromUser&quot;: false
+}</component>
   <component name="ProjectId" id="3MsZDEL0bZNuFlJZLgHh6vAc4WN" />
   <component name="ProjectLevelVcsManager">
     <OptionsSetting value="false" id="Update" />
+    <ConfirmationsSetting value="2" id="Add" />
   </component>
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
@@ -93,12 +103,15 @@
   <component name="PropertiesComponent"><![CDATA[{
   "keyToString": {
     "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "Python.parsing.executor": "Run",
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "RunOnceActivity.git.unshallow": "true",
     "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "SHARE_PROJECT_CONFIGURATION_FILES": "true",
     "codeWithMe.voiceChat.enabledByDefault": "false",
     "git-widget-placeholder": "master",
     "ignore.virus.scanning.warn.message": "true",
+    "last_opened_file_path": "C:/Users/GRIGS/PycharmProjects/DataScience_FinalProject",
     "node.js.detected.package.eslint": "true",
     "node.js.detected.package.tslint": "true",
     "node.js.selected.package.eslint": "(autodetect)",
@@ -107,6 +120,42 @@
     "python.packages.toolwindow.project.migrated.to.right.top.v2": "true"
   }
 }]]></component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="C:\Users\GRIGS\PycharmProjects\DataScience_FinalProject" />
+    </key>
+  </component>
+  <component name="RunManager">
+    <configuration name="parsing" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="DataScience_FinalProject" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/src" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="DEBUG_JUST_MY_CODE" value="false" />
+      <option name="RUN_TOOL" value="" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/src/parsing.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Python.parsing" />
+      </list>
+    </recent_temporary>
+  </component>
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
@@ -130,7 +179,15 @@
       <option name="project" value="LOCAL" />
       <updated>1796141937876</updated>
     </task>
-    <option name="localTasksCounter" value="2" />
+    <task id="LOCAL-00002" summary="Add datasets">
+      <option name="closed" value="true" />
+      <created>1796142244214</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1796142244214</updated>
+    </task>
+    <option name="localTasksCounter" value="3" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -149,6 +206,7 @@
   </component>
   <component name="VcsManagerConfiguration">
     <MESSAGE value="Initialize project structure and README" />
-    <option name="LAST_COMMIT_MESSAGE" value="Initialize project structure and README" />
+    <MESSAGE value="Add datasets" />
+    <option name="LAST_COMMIT_MESSAGE" value="Add datasets" />
   </component>
 </project>
