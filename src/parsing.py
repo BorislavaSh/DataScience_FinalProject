@@ -40,3 +40,11 @@ ps_raw = pd.read_csv(DATA + "virtwave-playstation-statistics.csv")
 
 check_ps = get_group(ps_raw, "PS5 consoles shipped since launch (cumulative sell-in)")
 print(check_ps)
+
+def fiscal_to_calendar_quarter(fis_year, fis_qrt, start_month, named_by="start"):
+   # Return the calendar quarter of a fiscal quarter.
+
+    start_year = fis_year if named_by == "start" else fis_year - 1
+    months = start_year * 12 + (start_month - 1) + 3 * (fis_qrt - 1)
+    year, qrt_index = divmod(months, 12)
+    return pd.Period(year=year, quarter=qrt_index // 3 + 1, freq="Q")

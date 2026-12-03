@@ -4,9 +4,9 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="b296335a-4b63-40ae-af0e-53358b5eb481" name="Changes" comment="Add datasets">
-      <change afterPath="$PROJECT_DIR$/src/parsing.py" afterDir="false" />
+    <list default="true" id="b296335a-4b63-40ae-af0e-53358b5eb481" name="Changes" comment="Add text parsing helper">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/parsing.py" beforeDir="false" afterPath="$PROJECT_DIR$/src/parsing.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -30,61 +30,61 @@
 }</component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.5142343982540766E-31" />
-      <entry key="MS500" value="1.1950796375483303E-6" />
-      <entry key="S2" value="0.062247751622967994" />
-      <entry key="S5" value="0.6118342763408051" />
-      <entry key="S10" value="1.344825250268408" />
-      <entry key="S30" value="2.433585951145209" />
-      <entry key="S60" value="3.281021732333698" />
-      <entry key="M2" value="4.487141471967105" />
-      <entry key="M5" value="8.537473717706039" />
-      <entry key="M10" value="16.114598186558705" />
-      <entry key="M15" value="21.927775569166627" />
-      <entry key="M30" value="31.54370685775965" />
-      <entry key="H1" value="38.642218286759636" />
-      <entry key="H2" value="42.99391663704756" />
-      <entry key="H4" value="45.408731645592965" />
-      <entry key="D1" value="47.55527866477253" />
-      <entry key="W1" value="47.93614584769955" />
+      <entry key="MS100" value="1.0000000000015503" />
+      <entry key="MS500" value="1.007554659835497" />
+      <entry key="S2" value="1.4957849598596114" />
+      <entry key="S5" value="2.1448101837805993" />
+      <entry key="S10" value="2.517442924862846" />
+      <entry key="S30" value="3.6163409284460926" />
+      <entry key="S60" value="6.020838932132158" />
+      <entry key="M2" value="9.67528356380336" />
+      <entry key="M5" value="16.18730541819344" />
+      <entry key="M10" value="24.664557780481484" />
+      <entry key="M15" value="31.117393740036448" />
+      <entry key="M30" value="42.1432153983303" />
+      <entry key="H1" value="50.56700784799963" />
+      <entry key="H2" value="55.840006450796025" />
+      <entry key="H4" value="58.79930255942034" />
+      <entry key="D1" value="61.44887680100869" />
+      <entry key="W1" value="61.92082288138308" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="1.0000000000027192" />
-      <entry key="MS500" value="1.0048627899819615" />
-      <entry key="S2" value="1.2640714063379643" />
-      <entry key="S5" value="1.5870681935624487" />
-      <entry key="S10" value="1.7662254398139658" />
-      <entry key="S30" value="1.9619249155829779" />
-      <entry key="S60" value="2.3199060719620554" />
-      <entry key="M2" value="3.0144053696562487" />
-      <entry key="M5" value="4.014282521086704" />
-      <entry key="M10" value="4.781209445094587" />
-      <entry key="M15" value="5.239676780329308" />
-      <entry key="M30" value="5.924556169147803" />
-      <entry key="H1" value="6.399174719515148" />
-      <entry key="H2" value="6.681553260258851" />
-      <entry key="H4" value="6.835949599537264" />
-      <entry key="D1" value="6.971958934644789" />
-      <entry key="W1" value="6.995976616678071" />
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="9.849135087835656E-153" />
+      <entry key="S2" value="1.2577503300231806E-38" />
+      <entry key="S5" value="9.993663474919195E-16" />
+      <entry key="S10" value="4.4321117527824986E-8" />
+      <entry key="S30" value="0.0057438607775978714" />
+      <entry key="S60" value="0.12552526955863513" />
+      <entry key="M2" value="0.7011840608840425" />
+      <entry key="M5" value="2.2400622466757705" />
+      <entry key="M10" value="3.5716084754138753" />
+      <entry key="M15" value="4.3137524098361855" />
+      <entry key="M30" value="5.37565241641762" />
+      <entry key="H1" value="6.095532447334225" />
+      <entry key="H2" value="6.521106219456557" />
+      <entry key="H4" value="6.753373539912069" />
+      <entry key="D1" value="6.957851258714709" />
+      <entry key="W1" value="6.993952535638629" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="4.8220294914412175E-5" />
-      <entry key="MS500" value="0.1379510967496902" />
-      <entry key="S2" value="0.8397168095887111" />
-      <entry key="S5" value="1.902889007592654" />
-      <entry key="S10" value="2.9270276058453355" />
-      <entry key="S30" value="4.31939535970832" />
-      <entry key="S60" value="5.551907182038868" />
-      <entry key="M2" value="7.466592532804852" />
-      <entry key="M5" value="12.530615389682447" />
-      <entry key="M10" value="20.881630572497347" />
-      <entry key="M15" value="27.156437300770936" />
-      <entry key="M30" value="37.46155530615007" />
-      <entry key="H1" value="45.03761767668058" />
-      <entry key="H2" value="49.673456200934574" />
-      <entry key="H4" value="52.24363986150603" />
-      <entry key="D1" value="54.52705895817495" />
-      <entry key="W1" value="54.93209681602599" />
+      <entry key="MS100" value="1.0038407735627243E-8" />
+      <entry key="MS500" value="0.02999836586036313" />
+      <entry key="S2" value="0.8283943591864683" />
+      <entry key="S5" value="1.7706104339681985" />
+      <entry key="S10" value="2.3042262456814684" />
+      <entry key="S30" value="3.5420101589466078" />
+      <entry key="S60" value="6.100055760674871" />
+      <entry key="M2" value="10.344418811158922" />
+      <entry key="M5" value="18.40518413346368" />
+      <entry key="M10" value="28.22020681997692" />
+      <entry key="M15" value="35.418455656170025" />
+      <entry key="M30" value="47.510948326263474" />
+      <entry key="H1" value="56.6580217422061" />
+      <entry key="H2" value="62.35868468686424" />
+      <entry key="H4" value="65.55141560565328" />
+      <entry key="D1" value="68.40651111361821" />
+      <entry key="W1" value="68.91474425106544" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -100,26 +100,26 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "Python.parsing.executor": "Run",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
-    "SHARE_PROJECT_CONFIGURATION_FILES": "true",
-    "codeWithMe.voiceChat.enabledByDefault": "false",
-    "git-widget-placeholder": "master",
-    "ignore.virus.scanning.warn.message": "true",
-    "last_opened_file_path": "C:/Users/GRIGS/PycharmProjects/DataScience_FinalProject",
-    "node.js.detected.package.eslint": "true",
-    "node.js.detected.package.tslint": "true",
-    "node.js.selected.package.eslint": "(autodetect)",
-    "node.js.selected.package.tslint": "(autodetect)",
-    "nodejs_package_manager_path": "npm",
-    "python.packages.toolwindow.project.migrated.to.right.top.v2": "true"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;Python.parsing.executor&quot;: &quot;Run&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;,
+    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
+    &quot;ignore.virus.scanning.warn.message&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;C:/Users/GRIGS/PycharmProjects/DataScience_FinalProject&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;python.packages.toolwindow.project.migrated.to.right.top.v2&quot;: &quot;true&quot;
   }
-}]]></component>
+}</component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
       <recent name="C:\Users\GRIGS\PycharmProjects\DataScience_FinalProject" />
@@ -187,7 +187,15 @@
       <option name="project" value="LOCAL" />
       <updated>1796142244214</updated>
     </task>
-    <option name="localTasksCounter" value="3" />
+    <task id="LOCAL-00003" summary="Add text parsing helper">
+      <option name="closed" value="true" />
+      <created>1796213055750</created>
+      <option name="number" value="00003" />
+      <option name="presentableId" value="LOCAL-00003" />
+      <option name="project" value="LOCAL" />
+      <updated>1796213055750</updated>
+    </task>
+    <option name="localTasksCounter" value="4" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -207,6 +215,7 @@
   <component name="VcsManagerConfiguration">
     <MESSAGE value="Initialize project structure and README" />
     <MESSAGE value="Add datasets" />
-    <option name="LAST_COMMIT_MESSAGE" value="Add datasets" />
+    <MESSAGE value="Add text parsing helper" />
+    <option name="LAST_COMMIT_MESSAGE" value="Add text parsing helper" />
   </component>
 </project>
