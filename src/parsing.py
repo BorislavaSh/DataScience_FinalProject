@@ -36,11 +36,6 @@ def get_group(raw_file, group_name):
     return rows.reset_index(drop=True)
 
 
-ps_raw = pd.read_csv(DATA + "virtwave-playstation-statistics.csv")
-
-check_ps = get_group(ps_raw, "PS5 consoles shipped since launch (cumulative sell-in)")
-print(check_ps)
-
 def fiscal_to_calendar_quarter(fis_year, fis_qrt, start_month, named_by="start"):
    # Return the calendar quarter of a fiscal quarter.
 
@@ -66,12 +61,22 @@ def ps5_ship_quarterly(raw):
     return rows[["quarter", "fiscal_year", "fiscal_q", "units_m"]].reset_index(drop=True)
 
 
-def ps5_fy(raw, group, value_name):
+def parse_fy(raw, group, value_name):
     # Generic parser for groups whose metric label is just "FY2021".
     rows = get_group(raw, group)
     rows["fiscal_year"] = rows["label"].str.extract(r"FY(\d{4})", expand=False).astype(int)
     return rows.rename(columns={"number": value_name})[["fiscal_year", value_name]]
 
+def ps5_ps4_cumulative(raw):
+    # PS4 and PS5 cumulative shipments (millions) by years since launch.
+
+    rows = get_group(raw, "PS4 vs PS5 cumulative shipments by year since launch")
+    rows = rows[rows["item"].str.contains(r"PS[45] \(cumulative\)")].copy()
+    rows["console"] = rows["item"].str.extract(r"(PS[45])", expand=False)
+    rows["years_since_launch"] = rows["label"].str.extract(r"Year (\d)", expand=False).astype(float)
+    rows.loc[rows["label"].str.contains("one quarter"), "years_since_launch"] = 6.25
+    rows.loc[rows["label"].str.contains("two quarters"), "years_since_launch"] = 6.5
+    return rows.pivot(index="years_since_launch", columns="console", values="number")
 
 # Xboxp parser
 def xbox_quarter(rows):
@@ -83,3 +88,41 @@ def xbox_quarter(rows):
     ]
     return rows
 
+def parse_xbox_quarterly_revenue(raw):
+    # Xbox revenue per Microsoft fiscal quarter, in billions of US dollars.
+    rows = get_group(raw, "Xbox revenue by quarter, July 2022 – September 2026")
+    rows = xbox_quarter(rows)
+    rows["marked_with_asterisk"] = rows["value"].str.contains(r"\*", regex=True)
+    rows = rows.rename(columns={"number": "revenue_bn"})
+    return rows[["quarter", "fiscal_year", "fiscal_q", "revenue_bn",
+                 "marked_with_asterisk"]].reset_index(drop=True)
+
+
+def parse_xbox_growth_quarterly(raw):
+    # Year-on-year growth (%) of Xbox revenue
+    rows = get_group(
+        raw, "Year-on-year growth in Xbox revenue, content and services, and hardware, by quarter")
+    rows = rows[rows["item"].isin(["Xbox revenue", "Content and services", "Hardware"])].copy()
+    rows = xbox_quarter(rows)
+    wide = rows.pivot(index="quarter", columns="item", values="number")
+    return wide.rename(columns={
+        "Xbox revenue": "total_yoy_pct",
+        "Content and services": "content_yoy_pct",
+        "Hardware": "hardware_yoy_pct",
+    })
+
+ps_raw = pd.read_csv(DATA + "virtwave-playstation-statistics.csv")
+xbox_raw = pd.read_csv(DATA + "virtwave-xbox-statistics.csv")
+check_ps = get_group(ps_raw, "PS5 consoles shipped since launch (cumulative sell-in)")
+print(check_ps)
+
+
+ps5_q = ps5_ship_quarterly(ps_raw)                              # PS5 shipments per quarter (millions)
+gns = parse_fy(ps_raw, "Game & Network Services segment sales", "gns_sales_bn_yen")
+trajectory = ps5_ps4_cumulative(ps_raw)                  # PS4 vs PS5 cumulative
+print(trajectory)
+xbox_rev_q = parse_xbox_quarterly_revenue(xbox_raw)               # Xbox revenue per quarter (billion USD)
+xbox_fy = parse_fy(xbox_raw, "Xbox (Gaming) revenue by Microsoft fiscal year, FY2019–FY2026", "xbox_rev_bn")
+xbox_growth_q = parse_xbox_growth_quarterly(xbox_raw)             # year-on-year growth in percent
+
+print("PS5 quarters parsed:", len(ps5_q), "| Xbox revenue quarters:", len(xbox_rev_q), "| Xbox growth quarters:", len(xbox_growth_q))
