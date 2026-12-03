@@ -48,3 +48,38 @@ def fiscal_to_calendar_quarter(fis_year, fis_qrt, start_month, named_by="start")
     months = start_year * 12 + (start_month - 1) + 3 * (fis_qrt - 1)
     year, qrt_index = divmod(months, 12)
     return pd.Period(year=year, quarter=qrt_index // 3 + 1, freq="Q")
+
+
+# PS5 file parser
+def ps5_ship_quarterly(raw):
+    # PS5 shipments
+    rows = get_group(raw, "PS5 consoles shipped by quarter")
+    rows = rows[rows["item"].str.startswith("Q")].copy()
+    rows["fiscal_year"] = rows["label"].str.extract(r"FY(\d{4})", expand=False).astype(int)
+    rows["fiscal_q"] = rows["item"].str.extract(r"Q(\d)", expand=False).astype(int)
+    rows["quarter"] = [
+        fiscal_to_calendar_quarter(fy, q, start_month=4, named_by="start")
+        for fy, q in zip(rows["fiscal_year"], rows["fiscal_q"])
+    ]
+    rows = rows.rename(columns={"number": "units_m"})
+    rows = rows.dropna(subset=["units_m"])       # pre-launch and not-yet-reported
+    return rows[["quarter", "fiscal_year", "fiscal_q", "units_m"]].reset_index(drop=True)
+
+
+def ps5_fy(raw, group, value_name):
+    # Generic parser for groups whose metric label is just "FY2021".
+    rows = get_group(raw, group)
+    rows["fiscal_year"] = rows["label"].str.extract(r"FY(\d{4})", expand=False).astype(int)
+    return rows.rename(columns={"number": value_name})[["fiscal_year", value_name]]
+
+
+# Xboxp parser
+def xbox_quarter(rows):
+    rows["fiscal_year"] = 2000 + rows["label"].str.extract(r"FY(\d{2})", expand=False).astype(int)
+    rows["fiscal_q"] = rows["label"].str.extract(r"Q(\d)", expand=False).astype(int)
+    rows["quarter"] = [
+        fiscal_to_calendar_quarter(fy, q, start_month=7, named_by="end")
+        for fy, q in zip(rows["fiscal_year"], rows["fiscal_q"])
+    ]
+    return rows
+
