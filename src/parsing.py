@@ -133,7 +133,11 @@ def parse_game_pass(raw):
     rows["date"] = pd.to_datetime(rows["label"], format="mixed")
     return rows.rename(columns={"number": "game_pass_m"})[["date", "game_pass_m"]]
 
-
+def load_games(path):
+    # Load the Kaggle games file; a blank subscription means 'None'.
+    games = pd.read_csv(path)
+    games["Subscription_Service"] = games["Subscription_Service"].fillna("None")
+    return games
 
 ps_raw = pd.read_csv(DATA + "virtwave-playstation-statistics.csv")
 xbox_raw = pd.read_csv(DATA + "virtwave-xbox-statistics.csv")
@@ -155,3 +159,7 @@ ps_plus = parse_ps_plus(ps_raw)
 game_pass = parse_game_pass(xbox_raw)
 
 print(f"PS Plus: {ps_plus}, Game Pass: {game_pass}")
+
+games = load_games(DATA + "xbox_playstation_games_dataset.csv")
+
+print(games.shape)

@@ -4,8 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="b296335a-4b63-40ae-af0e-53358b5eb481" name="Changes" comment="Add revenue and growth functions">
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+    <list default="true" id="b296335a-4b63-40ae-af0e-53358b5eb481" name="Changes" comment="Add Subscription (PS plus + Game Pass) parsing">
       <change beforePath="$PROJECT_DIR$/src/parsing.py" beforeDir="false" afterPath="$PROJECT_DIR$/src/parsing.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -31,60 +30,60 @@
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
       <entry key="MS100" value="1.0" />
-      <entry key="MS500" value="1.0004470910071315" />
-      <entry key="S2" value="1.3294289759421427" />
-      <entry key="S5" value="2.9770371028082065" />
-      <entry key="S10" value="5.069398349385228" />
-      <entry key="S30" value="7.99737275052529" />
-      <entry key="S60" value="9.228203310268682" />
-      <entry key="M2" value="10.079095858294798" />
-      <entry key="M5" value="12.823269506078407" />
-      <entry key="M10" value="20.407327384992634" />
-      <entry key="M15" value="29.042864228441573" />
-      <entry key="M30" value="51.95577605387413" />
-      <entry key="H1" value="78.45891242389477" />
-      <entry key="H2" value="99.81612470291775" />
-      <entry key="H4" value="113.58111281142854" />
-      <entry key="D1" value="127.05621222581266" />
-      <entry key="W1" value="129.57404996884054" />
+      <entry key="MS500" value="1.0" />
+      <entry key="S2" value="1.0000104592810435" />
+      <entry key="S5" value="1.0206671535714162" />
+      <entry key="S10" value="1.2838122610560845" />
+      <entry key="S30" value="3.3514676468869777" />
+      <entry key="S60" value="7.295856586799837" />
+      <entry key="M2" value="14.507653416539531" />
+      <entry key="M5" value="27.182839609530483" />
+      <entry key="M10" value="39.44761100166078" />
+      <entry key="M15" value="49.68575646662813" />
+      <entry key="M30" value="74.82055996877907" />
+      <entry key="H1" value="104.0774825652572" />
+      <entry key="H2" value="128.1802035965935" />
+      <entry key="H4" value="143.95585816180468" />
+      <entry key="D1" value="159.5682282523931" />
+      <entry key="W1" value="162.5029870762358" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="5.1710424654423E-244" />
-      <entry key="MS500" value="2.2014844431711743E-49" />
-      <entry key="S2" value="6.849815993672623E-13" />
-      <entry key="S5" value="1.3622962529739642E-5" />
-      <entry key="S10" value="0.0036909297649426534" />
-      <entry key="S30" value="0.15454154878604293" />
-      <entry key="S60" value="0.39311772891341723" />
-      <entry key="M2" value="0.6269910243318939" />
-      <entry key="M5" value="0.8314496753901872" />
-      <entry key="M10" value="1.0115787789736554" />
-      <entry key="M15" value="1.3393068957198107" />
-      <entry key="M30" value="2.6055894785424827" />
-      <entry key="H1" value="4.347494588487668" />
-      <entry key="H2" value="5.835921306956023" />
-      <entry key="H4" value="6.816445578152993" />
-      <entry key="D1" value="7.786900008846759" />
-      <entry key="W1" value="7.969144181152669" />
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="1.35257577034797E-310" />
+      <entry key="S2" value="3.4102828485655764E-78" />
+      <entry key="S5" value="1.030661753700337E-31" />
+      <entry key="S10" value="3.2103921157708094E-16" />
+      <entry key="S30" value="6.8473000642505726E-6" />
+      <entry key="S60" value="0.002616734618613543" />
+      <entry key="M2" value="0.05115402939144616" />
+      <entry key="M5" value="0.30512892436266154" />
+      <entry key="M10" value="0.6128065732132499" />
+      <entry key="M15" value="0.9588762786769981" />
+      <entry key="M30" value="2.204688449755791" />
+      <entry key="H1" value="3.999076090922674" />
+      <entry key="H2" value="5.597185957379843" />
+      <entry key="H4" value="6.675566492253958" />
+      <entry key="D1" value="7.7598434020522875" />
+      <entry key="W1" value="7.965182586763397" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.9726549474122855" />
-      <entry key="MS500" value="0.9949140043255089" />
-      <entry key="S2" value="1.3272504398889462" />
-      <entry key="S5" value="2.972983753338363" />
-      <entry key="S10" value="5.067494533368985" />
-      <entry key="S30" value="8.137587900899241" />
-      <entry key="S60" value="9.604805835551455" />
-      <entry key="M2" value="10.693210241465653" />
-      <entry key="M5" value="13.647840160746076" />
-      <entry key="M10" value="21.414420678120344" />
-      <entry key="M15" value="30.377959753931293" />
-      <entry key="M30" value="54.55705516648208" />
-      <entry key="H1" value="82.8027819150266" />
-      <entry key="H2" value="105.64961207870604" />
-      <entry key="H4" value="120.3961375562469" />
-      <entry key="D1" value="134.84284186583906" />
-      <entry key="W1" value="137.5431546262575" />
+      <entry key="MS100" value="4.99875413459153E-6" />
+      <entry key="MS500" value="0.08705071754181468" />
+      <entry key="S2" value="0.5431850121879273" />
+      <entry key="S5" value="0.8000306416192318" />
+      <entry key="S10" value="1.1410907059814848" />
+      <entry key="S30" value="3.2536134064964184" />
+      <entry key="S60" value="7.222021777988518" />
+      <entry key="M2" value="14.496983017036541" />
+      <entry key="M5" value="27.447380014173433" />
+      <entry key="M10" value="40.034835078575874" />
+      <entry key="M15" value="50.62535122597722" />
+      <entry key="M30" value="77.01290615618471" />
+      <entry key="H1" value="108.06872577140419" />
+      <entry key="H2" value="133.77276697997107" />
+      <entry key="H4" value="150.6288791417929" />
+      <entry key="D1" value="167.3276084888077" />
+      <entry key="W1" value="170.4681024479279" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -219,7 +218,15 @@
       <option name="project" value="LOCAL" />
       <updated>1796316953945</updated>
     </task>
-    <option name="localTasksCounter" value="7" />
+    <task id="LOCAL-00007" summary="Add Subscription (PS plus + Game Pass) parsing">
+      <option name="closed" value="true" />
+      <created>1796487220182</created>
+      <option name="number" value="00007" />
+      <option name="presentableId" value="LOCAL-00007" />
+      <option name="project" value="LOCAL" />
+      <updated>1796487220182</updated>
+    </task>
+    <option name="localTasksCounter" value="8" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -243,6 +250,7 @@
     <MESSAGE value="Add fiscal Q to calendar Q conversion" />
     <MESSAGE value="Add PS5 and Xbox files parsers" />
     <MESSAGE value="Add revenue and growth functions" />
-    <option name="LAST_COMMIT_MESSAGE" value="Add revenue and growth functions" />
+    <MESSAGE value="Add Subscription (PS plus + Game Pass) parsing" />
+    <option name="LAST_COMMIT_MESSAGE" value="Add Subscription (PS plus + Game Pass) parsing" />
   </component>
 </project>
