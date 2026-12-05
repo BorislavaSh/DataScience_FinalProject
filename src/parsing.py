@@ -78,7 +78,22 @@ def ps5_ps4_cumulative(raw):
     rows.loc[rows["label"].str.contains("two quarters"), "years_since_launch"] = 6.5
     return rows.pivot(index="years_since_launch", columns="console", values="number")
 
-# Xboxp parser
+
+def parse_ps_plus(raw):
+    # PS Plus subscribers (millions) with the calendar month they refer to.
+
+    rows = get_group(raw, "PlayStation Plus subscribers as published by Sony")
+    rows["fiscal_year"] = rows["label"].str.extract(r"FY(\d{4})", expand=False).astype(int)
+    month_number = {"Jun": 6, "Sep": 9, "Dec": 12, "Mar": 3}
+    rows["date"] = [
+        pd.Timestamp(year=fy + (1 if m == "Mar" else 0), month=month_number[m], day=1)
+        for fy, m in zip(rows["fiscal_year"], rows["item"])
+    ]
+    return rows.rename(columns={"number": "ps_plus_m"})[["date", "ps_plus_m"]]
+
+
+
+# Xboxp parser ---------------------------------------------------------
 def xbox_quarter(rows):
     rows["fiscal_year"] = 2000 + rows["label"].str.extract(r"FY(\d{2})", expand=False).astype(int)
     rows["fiscal_q"] = rows["label"].str.extract(r"Q(\d)", expand=False).astype(int)
@@ -111,6 +126,15 @@ def parse_xbox_growth_quarterly(raw):
         "Hardware": "hardware_yoy_pct",
     })
 
+
+def parse_game_pass(raw):
+    # Game Pass subscriber announcements (millions; '10M+' is read as 10).
+    rows = get_group(raw, "Xbox Game Pass subscribers as announced by Microsoft, 2020–2024")
+    rows["date"] = pd.to_datetime(rows["label"], format="mixed")
+    return rows.rename(columns={"number": "game_pass_m"})[["date", "game_pass_m"]]
+
+
+
 ps_raw = pd.read_csv(DATA + "virtwave-playstation-statistics.csv")
 xbox_raw = pd.read_csv(DATA + "virtwave-xbox-statistics.csv")
 check_ps = get_group(ps_raw, "PS5 consoles shipped since launch (cumulative sell-in)")
@@ -126,3 +150,8 @@ xbox_fy = parse_fy(xbox_raw, "Xbox (Gaming) revenue by Microsoft fiscal year, FY
 xbox_growth_q = parse_xbox_growth_quarterly(xbox_raw)             # year-on-year growth in percent
 
 print("PS5 quarters parsed:", len(ps5_q), "| Xbox revenue quarters:", len(xbox_rev_q), "| Xbox growth quarters:", len(xbox_growth_q))
+
+ps_plus = parse_ps_plus(ps_raw)
+game_pass = parse_game_pass(xbox_raw)
+
+print(f"PS Plus: {ps_plus}, Game Pass: {game_pass}")
