@@ -4,10 +4,9 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="b296335a-4b63-40ae-af0e-53358b5eb481" name="Changes" comment="Add Kaggle games file parsing">
-      <change afterPath="$PROJECT_DIR$/notebook/ps5_vs_xbox.ipynb" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/DataScience_FinalProject.iml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/DataScience_FinalProject.iml" afterDir="false" />
+    <list default="true" id="b296335a-4b63-40ae-af0e-53358b5eb481" name="Changes" comment="Add notebook, problem statement and data validation">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/notebook/ps5_vs_xbox.ipynb" beforeDir="false" afterPath="$PROJECT_DIR$/notebook/ps5_vs_xbox.ipynb" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -25,8 +24,12 @@
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
   <component name="GitHubPullRequestSearchHistory">{
+  &quot;history&quot;: [
+    {
+      &quot;assignee&quot;: &quot;BorislavaSh&quot;
+    }
+  ],
   &quot;lastFilter&quot;: {
-    &quot;state&quot;: &quot;OPEN&quot;,
     &quot;assignee&quot;: &quot;BorislavaSh&quot;
   }
 }</component>
@@ -38,61 +41,61 @@
 }</component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0091627730429347" />
-      <entry key="MS500" value="1.3958063705151111" />
-      <entry key="S2" value="2.051299018650178" />
-      <entry key="S5" value="2.494239182389749" />
-      <entry key="S10" value="2.7182402742423317" />
-      <entry key="S30" value="2.900290986307714" />
-      <entry key="S60" value="2.996210089389762" />
-      <entry key="M2" value="3.462260319504348" />
-      <entry key="M5" value="8.280437670761295" />
-      <entry key="M10" value="22.12793357051675" />
-      <entry key="M15" value="36.24720254571681" />
-      <entry key="M30" value="70.84983865223076" />
-      <entry key="H1" value="112.40324936555349" />
-      <entry key="H2" value="148.55776265441511" />
-      <entry key="H4" value="173.214949832635" />
-      <entry key="D1" value="198.3720205920957" />
-      <entry key="W1" value="203.18275879716703" />
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0" />
+      <entry key="S2" value="1.0" />
+      <entry key="S5" value="1.0" />
+      <entry key="S10" value="1.0000000004554253" />
+      <entry key="S30" value="1.004507107476121" />
+      <entry key="S60" value="1.2584454629312918" />
+      <entry key="M2" value="2.9769005788809206" />
+      <entry key="M5" value="8.491532399716814" />
+      <entry key="M10" value="18.038733300019427" />
+      <entry key="M15" value="29.348135343433473" />
+      <entry key="M30" value="62.49118661334555" />
+      <entry key="H1" value="107.9137413477353" />
+      <entry key="H2" value="150.55382206442002" />
+      <entry key="H4" value="180.9026533481134" />
+      <entry key="D1" value="212.76052910219897" />
+      <entry key="W1" value="218.94631986473811" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
       <entry key="MS500" value="0.0" />
-      <entry key="S2" value="1.2675128482672506E-299" />
-      <entry key="S5" value="2.7617282863234514E-120" />
-      <entry key="S10" value="1.6618448442389116E-60" />
-      <entry key="S30" value="1.1844866165582041E-20" />
-      <entry key="S60" value="1.0883412224841075E-10" />
-      <entry key="M2" value="1.0432359588761087E-5" />
-      <entry key="M5" value="0.010192587721682219" />
-      <entry key="M10" value="0.11200152988781592" />
-      <entry key="M15" value="0.3088134933090372" />
-      <entry key="M30" value="1.2511635207368015" />
-      <entry key="H1" value="3.012611231661731" />
-      <entry key="H2" value="4.858044040008395" />
-      <entry key="H4" value="6.21919224719431" />
-      <entry key="D1" value="7.668797434283918" />
-      <entry key="W1" value="7.9517642183839055" />
+      <entry key="S2" value="0.0" />
+      <entry key="S5" value="6.945396607562649E-180" />
+      <entry key="S10" value="2.635412037530877E-90" />
+      <entry key="S30" value="1.3812835564473843E-30" />
+      <entry key="S60" value="1.1752802033759358E-15" />
+      <entry key="M2" value="3.428236062833928E-8" />
+      <entry key="M5" value="0.0010350461784937284" />
+      <entry key="M10" value="0.035691236096042925" />
+      <entry key="M15" value="0.14407479963615757" />
+      <entry key="M30" value="0.8545942207678353" />
+      <entry key="H1" value="2.4898089854906784" />
+      <entry key="H2" value="4.416445922418664" />
+      <entry key="H4" value="5.9297955066229395" />
+      <entry key="D1" value="7.608135209347769" />
+      <entry key="W1" value="7.942747810156682" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.9481313829337205" />
-      <entry key="MS500" value="1.378493279753451" />
-      <entry key="S2" value="2.044820688912418" />
-      <entry key="S5" value="2.4910483198227826" />
-      <entry key="S10" value="2.71649214924539" />
-      <entry key="S30" value="2.8996668321705847" />
-      <entry key="S60" value="2.995887477218451" />
-      <entry key="M2" value="3.462066753047979" />
-      <entry key="M5" value="8.288887050715159" />
-      <entry key="M10" value="22.234549825525296" />
-      <entry key="M15" value="36.549043488449456" />
-      <entry key="M30" value="72.0933751777161" />
-      <entry key="H1" value="115.40956060231625" />
-      <entry key="H2" value="153.41156833313195" />
-      <entry key="H4" value="179.43165016167447" />
-      <entry key="D1" value="206.0403391456045" />
-      <entry key="W1" value="211.13445286512746" />
+      <entry key="MS100" value="0.8705505632961241" />
+      <entry key="MS500" value="0.9726549474122855" />
+      <entry key="S2" value="0.9930924954370359" />
+      <entry key="S5" value="0.9972312513520695" />
+      <entry key="S10" value="0.9986146665545133" />
+      <entry key="S30" value="1.0040388249075873" />
+      <entry key="S60" value="1.2580374222016715" />
+      <entry key="M2" value="2.9761194373988054" />
+      <entry key="M5" value="8.49145169698413" />
+      <entry key="M10" value="18.072017162605395" />
+      <entry key="M15" value="29.48843215246083" />
+      <entry key="M30" value="63.34027209815016" />
+      <entry key="H1" value="110.39818388467482" />
+      <entry key="H2" value="154.9663323566933" />
+      <entry key="H4" value="186.83003094014205" />
+      <entry key="D1" value="220.36818213032814" />
+      <entry key="W1" value="226.8889965889875" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -147,8 +150,8 @@
       <option name="IS_MODULE_SDK" value="true" />
       <option name="ADD_CONTENT_ROOTS" value="true" />
       <option name="ADD_SOURCE_ROOTS" value="true" />
-      <option name="DEBUG_JUST_MY_CODE" value="false" />
       <option name="RUN_TOOL" value="" />
+      <option name="RUN_AS_SCRIPT" value="" />
       <option name="SCRIPT_NAME" value="$PROJECT_DIR$/src/parsing.py" />
       <option name="PARAMETERS" value="" />
       <option name="SHOW_COMMAND_LINE" value="false" />
@@ -167,7 +170,7 @@
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
-        <option value="bundled-python-sdk-f644669ce6d9-5c0e4880bfa8-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-262.13037.18" />
+        <option value="bundled-python-sdk-bd0420dd69d0-f23a76ab2c22-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-263.8311.194" />
       </set>
     </attachedChunks>
   </component>
@@ -243,7 +246,15 @@
       <option name="project" value="LOCAL" />
       <updated>1796487441318</updated>
     </task>
-    <option name="localTasksCounter" value="9" />
+    <task id="LOCAL-00009" summary="Add notebook, problem statement and data validation">
+      <option name="closed" value="true" />
+      <created>1796825197217</created>
+      <option name="number" value="00009" />
+      <option name="presentableId" value="LOCAL-00009" />
+      <option name="project" value="LOCAL" />
+      <updated>1796825197217</updated>
+    </task>
+    <option name="localTasksCounter" value="10" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -269,6 +280,7 @@
     <MESSAGE value="Add revenue and growth functions" />
     <MESSAGE value="Add Subscription (PS plus + Game Pass) parsing" />
     <MESSAGE value="Add Kaggle games file parsing" />
-    <option name="LAST_COMMIT_MESSAGE" value="Add Kaggle games file parsing" />
+    <MESSAGE value="Add notebook, problem statement and data validation" />
+    <option name="LAST_COMMIT_MESSAGE" value="Add notebook, problem statement and data validation" />
   </component>
 </project>
