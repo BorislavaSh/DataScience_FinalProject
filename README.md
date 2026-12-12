@@ -22,4 +22,5 @@ sources can (and cannot) tell us about the PlayStation 5 and Xbox Series X|S eco
 ```
 data/raw/       original CSV files
 notebooks/      the report
+src/            code
 ```
